@@ -1,4 +1,4 @@
-with open("input.txt", "r") as f:
+with open("2026/Jour_1/input.txt", "r") as f:
         content = f.read()
 
 sp = content.split("\n")

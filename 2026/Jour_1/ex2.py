@@ -1,4 +1,4 @@
-f = open("input.txt", "r")
+f = open("2026/Jour_1/input.txt", "r")
 content = f.read()
 f.close()
 
